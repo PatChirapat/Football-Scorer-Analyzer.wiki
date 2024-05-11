@@ -2,7 +2,9 @@
 
 
 ## Description
-Football-Scorer-Analyzer is an application built with a Python GUI explores data about top league scorers. It gives informative statistics and correlations to help you quickly understand the data.
+The Football Scorers Analyzer is an application designed to help football enthusiasts analyze and identify trends in football scorers' performance. The application provides functionalities to summarize the data, show descriptive statistics, and visualize the data through distribution graphs.
 
-## Weekly Plan
+##Development Plan and Milestone
 [Weekly Plan](https://github.com/PatChirapat/Football-Scorer-Analyzer/wiki/Weekly-Plan)
+[UML Class diagram]()
+[Sequence Diagram]()
