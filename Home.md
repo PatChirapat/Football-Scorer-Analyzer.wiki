@@ -6,5 +6,9 @@ The Football Scorers Analyzer is an application designed to help football enthus
 
 ## Development Plan and Milestone
 [Weekly Plan](https://github.com/PatChirapat/Football-Scorer-Analyzer/wiki/Weekly-Plan)
+
+## UML Class Diagram
 [UML Class diagram]()
+
+## Sequence Diagram
 [Sequence Diagram]()
