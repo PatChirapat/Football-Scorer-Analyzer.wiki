@@ -1,4 +1,4 @@
-| Week | Task | Miestone |
+| Week | Task | Milestone |
 | :---:|:---:|:---:|
 |1| Improve project proposal| Dataset Approved|
 | | Create github repository|  |
